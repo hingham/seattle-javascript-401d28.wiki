@@ -14,6 +14,8 @@
 1. Write tests. First.
 2. Write as little code as possible.
 3. Writing tests to anticipate bugs
+4. Helps us think about how to modularize code (think like an engineer) 
+
 
 
 
