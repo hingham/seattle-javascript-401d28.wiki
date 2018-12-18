@@ -14,3 +14,7 @@
 .call(object, params) to provide context to use this
 
 .apply(object, [array]) to provide context to use this and an array with params
+
+
+## Examples of using Objects and Inheritance
+* https://repl.it/@hingham/objects-inheritance-prototypes
