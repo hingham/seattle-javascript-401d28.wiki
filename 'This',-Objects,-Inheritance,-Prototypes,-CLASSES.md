@@ -18,3 +18,8 @@
 
 ## Examples of using Objects and Inheritance
 * https://repl.it/@hingham/objects-inheritance-prototypes
+
+## Examples of using classes and factories to inhereit and create new things 
+* https://repl.it/@hingham/classes-inheriting
+* https://repl.it/@hingham/factories
+
