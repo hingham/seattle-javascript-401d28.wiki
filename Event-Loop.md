@@ -1,5 +1,7 @@
 Helper repl.it: https://repl.it/@hingham/CallBacks-are-awesome
 
+Helper repl.it promises: https://repl.it/@hingham/Promises
+
 Hoisting: 
 
 Event Loop: 
