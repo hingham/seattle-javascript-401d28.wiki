@@ -15,3 +15,7 @@ Node.js core API uses asynchronous event-driven architecture:
 Notes on testing:
 *Can't test an emit--it just emits
 *Can test other function independently 
+
+Issues: 
+If an event isn't heard, what do you do? May need to require that it gets heard.
+
