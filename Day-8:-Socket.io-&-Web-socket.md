@@ -1,4 +1,6 @@
 ## Classnotes: 
+Repl.it notes: https://repl.it/@hingham/Socketio?language=javascript
+
 Web sockets combine HTTP and TCP servers, used all over the place
 Slack is a web application, javaScript websocket application that uses sockets
 Sockets maintain a connect, keeps you alive, socket.io will fall back to sockets if something fails
