@@ -1,17 +1,32 @@
+## Classnotes: 
+Web sockets combine HTTP and TCP servers, used all over the place
+Slack is a web application, javaScript websocket application that uses sockets
+Sockets maintain a connect, keeps you alive, socket.io will fall back to sockets if something fails
 
-Notes:
+### What we can do to work with socket.io: 
+Build a server (will take and fill request)
+* needs to have a lister (.on)
+* needs to have a responder (.emit)
+
+### Define clients: (anybody who is able to throw an event to a server)
+* could be person at a computer
+* could be another server
+* could be a database
+* could be an app/file
+
+## Reading Notes:
 Purpose: "provides real time, bi-directional, event driven communication"
 Use: 
 * use with node.js, 
 * has client side and server side library to enable communication
 * npm install --save socket.io
 
-## Set up server side:
+### Set up server side:
 `io.on('connection', function(socket){`
   `console.log('a user connected');`
 `});`
 
-## Set up client side: 
+### Set up client side: 
 `<script src="/socket.io/socket.io.js"></script>`
 `<script>`
   `var socket = io();`
