@@ -1,4 +1,5 @@
 TCP: Transmission Control Panel
+Stateful: it knows who you are
 
 Role is to transmit data to the network. Protocol ensures everyone does it the same. Data is transmitted in packets. 
 
