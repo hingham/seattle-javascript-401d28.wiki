@@ -25,3 +25,5 @@ TCP protocol:
 web has problems with bandwidth -- streaming uses less memory in the moment than downloading
 TCP uses 20 GB data but delivers pieces of information slowly over time 
 Everything in stored in packets, which are made up of buffers
+
+Websockets combine both HTTP and TCP
