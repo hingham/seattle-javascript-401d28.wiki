@@ -16,6 +16,18 @@ Build a server (will take and fill request)
 * could be a database
 * could be an app/file
 
+### Namespace
+-a server can have n namespaces
+-could be a folder on a system that has files in it
+-an example of a name space is a workspaces in slack (such as your staff)
+-can hold rooms
+-name spaces get registered inside the socket.io
+
+### Rooms
+-a room can exist inside a namespace
+-each unique channel or conversation in slack is an example of a room
+
+
 ## Reading Notes:
 Purpose: "provides real time, bi-directional, event driven communication"
 Use: 
