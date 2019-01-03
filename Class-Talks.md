@@ -1,0 +1,14 @@
+Single Responsibility Principal: 
+
+5 solid principals: 1st of the 5 (for solid software architecture)
+
+Def: A class should have only one reason to change; every module or class should have responsibility over a single part of the functionality provided by the software. What to be able to change one thing, and not have to change the thing in other places of the class.
+
+(want to gather code that changes for a similar reason, only want to make a change that matters)
+
+Cohesion: used to describe how relevant code segments within a class are to each other
+
+Coupling: similar to cohesion, coupling is used to describe how linked modules of an application are to each other -can be bad if changing one thing makes 40 other things break
+
+Robustness: describes how well a computer system or algorithm can handle malfunctions and/or mistakes in athe codebase
+
