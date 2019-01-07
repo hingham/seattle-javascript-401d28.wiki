@@ -1,5 +1,5 @@
 ## Single Responsibility Principal: 
-5 SOLID principals: 1st of the 5 (for solid software architecture)
+5 SOLID principals: 1st of the 5 (for solid software architecture)--maintainable, robust, reuseable
 
 Def: A class should have only one reason to change; every module or class should have responsibility over a single part of the functionality provided by the software. What to be able to change one thing, and not have to change the thing in other places of the class. (want to gather code that changes for a similar reason, only want to make a change that matters)
 
@@ -16,5 +16,13 @@ Def:
 * should not need to be updated in more than one spot
 * Open (open for extension)
 * Closed (closed for modification)
+
+
+## Liskov Substitution Principal: objects of a superclass shall be replaceable with objects of its subclasses without breaking the application
+1. No new errors should be thrown by its subtype
+2. New subclass extend without replacing the functionality of the superclass --can extend without replacing functionality of the superclass
+3. Make things where everything in superclasses applies to the subclass
+
+
 
 
