@@ -1,5 +1,7 @@
 ## ReST : Representational State Transport
 
+Repl.it notes from class: https://repl.it/@hingham/json-http-apis
+
 Uses http to do its work. It works by giving commands and data to the server. Resource has stuff to transfer. has verbs: 
 * HTTP: browser to server (Rest)
 * * Get: envelope with stuff --browser can do (Read)
