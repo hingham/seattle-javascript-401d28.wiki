@@ -1,5 +1,5 @@
 ## Single Responsibility Principal: 
-5 SOLID principals: 1st of the 5 (for solid software architecture)--maintainable, robust, reuseable
+5 SOLID principals: 1st of the 5 (for solid software architecture)--maintainable, robust, reusable
 
 Def: A class should have only one reason to change; every module or class should have responsibility over a single part of the functionality provided by the software. What to be able to change one thing, and not have to change the thing in other places of the class. (want to gather code that changes for a similar reason, only want to make a change that matters)
 
@@ -24,5 +24,13 @@ Def:
 3. Make things where everything in superclasses applies to the subclass
 
 
+## Interface Segregation Principal  
 
+Interfaces are good: but JavaScript does not have interfaces --we just got classes with ES6
+* one way to relate these is that interfaces can solve the Listov principal
+* * since we don't have that, we can uses class and factories--assemble stuff from parts of other classes to work around not having interfaces
+
+Interface segregation principal because javascript doesn't have interfaces--need to next classes to inherit stuff from their parent class. Important to think about nesting all the related classes.
+
+Take away: Clients should not be forced to depend on methods they do not use
 
