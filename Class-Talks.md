@@ -39,7 +39,7 @@ Take away: Clients should not be forced to depend on methods they do not use
 --high level modules **(like a superclass)** should not depend on low level modules
 --high level modules should depend on abstraction
 Abstraction: is the idea of reducing complexity to achieve efficiency:
-(another way to think of abstraction is something that can be added that won't effect the application)
+(another way to think of abstraction is something that can be added that won't effect the application, should be able to have a high level conversation about what the code is doing)
 * cannot be modified
 * can be extended
 * modules, data-structures and functions
