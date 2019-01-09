@@ -34,3 +34,13 @@ Interface segregation principal because javascript doesn't have interfaces--need
 
 Take away: Clients should not be forced to depend on methods they do not use
 
+
+##D- Dependency Innversion Principal
+--high level modules **(like a superclass)** should not depend on low level modules
+--high level modules should depend on abstraction
+Abstraction: is the idea of reducing complexity to achieve efficiency:
+(another way to think of abstraction is something that can be added that won't effect the application)
+* cannot be modified
+* can be extended
+* modules, data-structures and functions
+Goal is to decouple the code: open/closed principal and the liskov principal, then your code also follows the dependency inversion principal
