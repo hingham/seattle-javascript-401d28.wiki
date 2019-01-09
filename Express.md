@@ -1,0 +1,25 @@
+**Middleware Summary**: any member of functions invoked by express js routing layer, before final request handler is made; on defined routes, do something, then pass it along to the next function. We use the hppt req res objects in order to alter and pass something to the next function. 
+
+We can add functions to the parameters to check for things, and modularize these functions. Example of functions include something to check for authentication. All middleware functions require the next parameter it gets passed to the next function. The last function does not require next().
+
+###App.use( param ): this will run middleware on all requests: aka every time we navigate to the route, we will run everything we saw above in app.use. It is told it will run in the get request
+
+###Include function as parameter: this will ensure middleware is only run where it is called
+
+**Link to Middleware tutorial**: https://www.tutorialspoint.com/expressjs/expressjs_middleware.htm
+
+Express Router: Router, a mini express application. Provides routing APIs like .use .get .param and route. To use:
+
+1) call the instance 
+`app.get()`
+2) apply routes 
+`app.get('/', )`
+3) Tell application to use the routes 
+`app.get('/', (req, res){`
+`res.send('hello world');`
+`}`
+
+**Router middleware: app.use()**
+Use will apply to all of the requests in our application. 
+
+More examples: https://scotch.io/tutorials/learn-to-use-the-new-router-in-expressjs-4
