@@ -3,7 +3,7 @@ Design patterns: a term used to describe a general, reusable solution to a commo
 Three types of pattern categories
 1. Creational
 2. Structural
-3. Behavioral - used to communicate between entities 
+3. Behavioral - used to communicate between entities --identify common communication patterns between objects
 
 Strategy is a behavioral pattern--allows encapsulation of alternative algorithm for a particular task, allows you to select an algorithm at runtime
 * Encapsulate what varies
@@ -17,5 +17,13 @@ When to use examples
 
 Great when you have a single goal that can be met with 
 
+Observer Pattern: example of a behavioral pattern
+* used when there is one-to-many relationship between objects such as if one object is modified, dependant objects are to be notified automatically
 
+SUBJECT - maintains a list of observers
+OBSERVED: provides an update 
+
+message gets broadcast to whoever wants to hear it
+Any time you want an event heard by multiple parties
+link to javascript tutorial: https://www.dofactory.com/javascript/observer-design-pattern
 
