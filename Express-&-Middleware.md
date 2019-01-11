@@ -23,3 +23,28 @@ Express Router: Router, a mini express application. Provides routing APIs like .
 Use will apply to all of the requests in our application. 
 
 More examples: https://scotch.io/tutorials/learn-to-use-the-new-router-in-expressjs-4
+
+### Query Strings
+**router.get('api/v1/:model', callFunction);**
+--the browser will name the thing after model, and we can access it
+**router.get('api/v1/:model?lat=40', callFunction);**
+--the browser will name the thing after model, the stuff after the ? is options, we can access it with req.params.query.lat to get to that stuff
+
+
+**command for jsDOC:**
+jsdoc **/*.js -d ./doc
+--gets every documented thing in the whole repo
+--this will put it in the doc folder
+--the doc folder to go to the server root
+localhost:3000/doc
+--should give you the documentation if you wrote the documentation correctly
+--might have to move node modules
+--add to scripts: "doc" : "jsdoc **/*.js -d ./doc"
+then you can do npm run doc
+
+
+getting a relative file path
+app.use(express.static(`${__dirname}./doc`)); 
+
+
+
