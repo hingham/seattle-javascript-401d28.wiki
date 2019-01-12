@@ -26,9 +26,9 @@ More examples: https://scotch.io/tutorials/learn-to-use-the-new-router-in-expres
 
 ### Query Strings
 **router.get('api/v1/:model', callFunction);**
---the browser will name the thing after model, and we can access it
+* the browser will name the thing after model, and we can access it
 **router.get('api/v1/:model?lat=40', callFunction);**
---the browser will name the thing after model, the stuff after the ? is options, we can access it with req.params.query.lat to get to that stuff
+* the browser will name the thing after model, the stuff after the ? is options, we can access it with req.params.query.lat to get to that stuff
 
 
 **command for jsDOC:**
