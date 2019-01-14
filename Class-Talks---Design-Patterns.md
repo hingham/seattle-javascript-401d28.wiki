@@ -27,3 +27,15 @@ message gets broadcast to whoever wants to hear it
 Any time you want an event heard by multiple parties
 link to javascript tutorial: https://www.dofactory.com/javascript/observer-design-pattern
 
+## Momento:
+* example: test editor: you can undo what you have done
+* to enable you to go back in time, it saves what you have entered at any given character
+* redundant, numerous --can be a problem because there is a memory problem
+
+**keyworks**
+* originator: vscode (makes momentos)
+* state: what you have typed
+* momentos: the stuff that has been saved in memory
+* Mementos are managed by the **Caretaker** (caretaker cannot read the momentos)
+* private key: originator can change the mementos
+* momento can never be changed
