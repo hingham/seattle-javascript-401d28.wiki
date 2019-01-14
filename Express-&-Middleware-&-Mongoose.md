@@ -31,6 +31,11 @@ More examples: https://scotch.io/tutorials/learn-to-use-the-new-router-in-expres
 * the browser will name the thing after model, the stuff after the ? is options, we can access it with req.params.query.lat to get to that stuff
 
 
+### Mongoose:
+repl.it notes: https://repl.it/@hingham/mongo
+
+Middleware/hooks are functions which get control during execution of asynchronous functions. They do things before the method is called on the middle ware, and are usually written with a pre in front. See repl for example of how to use the hooks. Middleware is specified in the schema file and can help write plugins. Mongoose has 4 types of middleware including document middleware, model middleware, aggregate middleware, and query middleware. For document middleware, this refers to a document.
+
 **command for jsDOC:**
 jsdoc **/*.js -d ./doc
 --gets every documented thing in the whole repo
@@ -45,6 +50,7 @@ then you can do npm run doc
 
 getting a relative file path
 app.use(express.static(`${__dirname}./doc`)); 
+
 
 
 
