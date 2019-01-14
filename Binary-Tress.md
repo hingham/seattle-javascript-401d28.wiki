@@ -1,7 +1,8 @@
 Binary Trees:
 
+Repl notes: https://repl.it/@hingham/Trees
 
-Everything is a tree is a node
+Everything in a tree is a node
 Node is a carrier for a thing
 Edge : a link or a connection in a node 
 * look back: in a linked list, that connection is called next
