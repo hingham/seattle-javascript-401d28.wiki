@@ -39,3 +39,13 @@ link to javascript tutorial: https://www.dofactory.com/javascript/observer-desig
 * Mementos are managed by the **Caretaker** (caretaker cannot read the momentos)
 * private key: originator can change the mementos
 * momento can never be changed
+
+
+### Facade Pattern: (similar to interface) 
+
+* creates a simple interface for a complex system
+* provides entry points to each level of software
+* helps poorly designed systems
+* facade interacts with the client and handles the requests to the client
+* useful if you are going to change something out, put a facade in place so you can switch the whole thing out
+
