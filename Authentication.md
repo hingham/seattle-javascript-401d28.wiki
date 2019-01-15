@@ -4,6 +4,9 @@ Who you are
 Authorization:
 What you can do
 
+Repl: file structure and code for basic authentication when signing up and signing in
+https://repl.it/@hingham/authorization-javaScript
+
 1) create an account
 * app.post('/signup', () =>{});
 * require two things
