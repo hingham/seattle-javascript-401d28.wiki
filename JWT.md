@@ -29,3 +29,6 @@ Now that you've logged in once, how do you keep that thing?
 * you can exchange that gift for information
 
 Improve: expiration time, rotating secret "token seed"; one time use; token has the IP or other stuff; session collection that stores some stuff including the session id
+
+
+Link for adding security features built into JWT: https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
