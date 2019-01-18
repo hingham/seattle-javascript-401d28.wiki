@@ -61,3 +61,10 @@ Proxy function: should be similar to the real call, hits proxy first, checks cac
 Proxy is not just any 3rd party service
 Any class or constructor that you build that restricts something can be a proxy (when something is them, when you are giving them control to be you)
 Code example: OAuth is a proxy when the server is then you 
+
+State Pattern: if the light is green, do this, yellow, do this, red, do this
+Examples: login - did you login correctly / different roles
+
+
+Observer pattern: When state changes, calls this method, 
+State pattern tells about how this should be changed
