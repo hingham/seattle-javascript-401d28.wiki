@@ -39,6 +39,13 @@ Scrum -- subset of agile
 * sprints allow people to ship software regularly
 * sprint planning, daily standups, sprint demo, sprint retrospective
 
+## Acceptance Test Driven Development:
+
+* bring users into test design process before edit has stopped
+* discuss , develop, deliver, repeat
+
+* 
+
 
 
 
