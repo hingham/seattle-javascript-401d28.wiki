@@ -11,6 +11,20 @@
 * reducer is an activity (thing that does the work) that we perform to change data
 * * user clicks delete and action gets dispatched
 * trigger an action it dispatches an action with the parameters you sent along with the action
+* actions dispatch events by name, if both reducers have the same name then they will both get called when the action is dispatched
+** if you have reducers that have commonly same thing, thing about making them have the same payload
+
+--Basic Redux
+Create a store
+provide that store to the children
+
+#### mapStateToProps
+* gets what it wants and calls it what ever it wants (becomes this.props.stuff)
+
+//you need dispatch, runs a function that calls a dispatch against what we see
+const mapDispatchToProps
+
+export default connect(mapStateToProps, mapDispatchToProps)(App)
 
 ### Add dependencies
 * react-redux
