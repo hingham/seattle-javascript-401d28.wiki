@@ -32,4 +32,24 @@
 * make it easy to close or exit 
 
 
+Remember how we have done it:
+superagent.get('/whatever').query({car: 'whatever', foo: 'bar}) --tacks in onto the url string
+superagent.post('/whatever').send(object) -- post will but it on the inside
+
+Redux:
+* the form is good for managing form state
+
+
+player-form-2.js:
+npm i `react-jsonschema-form`
+
+```javaScript
+import React from 'react';
+import Form from 'react-jsonschema-form'; 
+import schema from './schema.json';
+
+const uiSchema = {
+
+}
+
 
