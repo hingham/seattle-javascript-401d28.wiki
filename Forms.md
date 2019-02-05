@@ -40,6 +40,13 @@ Redux:
 * the form is good for managing form state
 
 
+Redux form vs json form:
+* json form you are limited with styling
+* given any set of json, you can make any form
+* redux means that it can work in an exact, perfect way
+* redux allows you to style it exactly as you like
+* redux creates a lot of more, because you have to create each field--cannot do something generic
+
 player-form-2.js:
 npm i `react-jsonschema-form`
 
@@ -49,7 +56,20 @@ import Form from 'react-jsonschema-form';
 import schema from './schema.json';
 
 const uiSchema = {
-
+_id: {'ui:widget': 'hide'},
+__v: {'ui:widget':'hidden'}
 }
+
+const Form = (props)=>{
+const _handleSubmit = (data) =>{
+props.onSubmit(data.formData);
+}
+return (
+<JSONSchemaForm schema = {schema} uiSchema={uiSchema} onSubmit={_handleSubmit}/>
+)
+}
+```
+##### Summary: brings in schema library, brings in the schema itself, bring in ui schema, and then render it out using the library
+
 
 
