@@ -26,4 +26,15 @@
   * use something with tunnel to get the phone app to work\
   * shake phone to see menu to help debug
     * hardware -> shake to see the menu
-* styles are hard
+* styles are hard in React Native
+
+#### App Store Connect
+* $90 / year
+* Apple store and google play have a similar eco system
+  * need to create a secured certificate
+  * need to create a secure app id
+  * need to create provision profile
+  * need to add different build lines 
+[front row video on making the app](https://frontrowviews.com/Home/Event/Play/5c2eb36dc1b9a306bc9bee50)
+
+
