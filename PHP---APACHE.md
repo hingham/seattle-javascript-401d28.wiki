@@ -40,7 +40,31 @@ Rest of the World:
 * dynamic apps (can do about 20 requests/second about 300k/day)
   * shell out * spit out
 * APACHE matches domain names to folders
-*
+
+
+Top JavaScript Frameworks:
+* popular, open-source, front-end development framework
+* mainly used for developing dynamic single-page web applications
+* all the contents from the server to the browser along with webpages simultaneously 
+* companies that use angular
+  * PayPal, Freelancer, LinkedIn, Lego
+* has a native script for native apps 
+* allows for adding if conditional statements
+
+
+React: 
+* preferred for high performing 
+* Instagram and Facebook uses it
+* features 
+ * components
+ * jsx
+ * databinding
+
+Ember.js
+* open-source framework 
+* developers can create a single page app
+* flexible framework
+* widget based approach with ember component
 
 
 EX: medium is doing about 30-40 million per day
