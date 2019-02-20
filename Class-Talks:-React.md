@@ -41,3 +41,31 @@ Webpack bundles the modules and turns them into es5 code that the browser can ru
 #### componentDidUpdate: when react updates something already in the dom
 #### componentDidUnmount: when react removes it from the DOM
 
+# Acceptance Tests:
+* can we ship it? 
+  * check uniformity across platform
+  * compare project against clients design specifications
+  * want to work with the client to make sure it is the correct margin
+  * ensure no unexpected changes between versions
+  * similar to snapshot testing
+* Examples 
+  * multi browser support
+  * environment testing - especially at video games
+  * refactoring front-end
+  * focus group review
+  * apps on different os
+Work smarter, not harder
+  * machines are great at comparing things
+
+PhantomCSS
+* node.js tool 
+  * headless browser for page automation
+  * casperJS contains navigation actions
+  * resemble.js compares current screenshot to baseline
+
+Chromatic
+* npm i storybook-chromatic
+* `.storybook/config
+* import 'storybook-chromic'
+* provides graph that shows the differences 
+
