@@ -55,3 +55,14 @@ Events:
 `socket.emit('test', stuff);`
 in the html file
 `socket.on('test', function(data){//do some stuff//};);
+
+## Using With React
+`import {SocketProvider,socketConnect} from 'socket.io-react';`
+
+https://www.npmjs.com/package/socket.io-react
+
+
+import io from 'socket.io-client';
+ 
+`const socket = io('http://localhost');`
+`https://www.npmjs.com/package/socket.io-client`
